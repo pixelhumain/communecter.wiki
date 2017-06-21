@@ -1,3 +1,5 @@
+# ATTENTION : le wiki a été transféré sur [celui du nouveau module CO2](https://github.com/pixelhumain/co2/wiki)
+
 Bienvenue sur le wiki de Communecter
 
 Les pages suivantes sont maintenues par l'équipe Documentation de Communecter
