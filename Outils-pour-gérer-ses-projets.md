@@ -19,6 +19,12 @@ J'ai utilisé une syntaxe assez simple pour s'y retrouver avec les termes dans c
 ## Prenons notre temps
  
 La fonctionnalité étant totalement indépendante de communecter, nous pouvons vraiment prendre notre temps et faire quelque chose de génial qui défiera toutes les lois de l’internet et qui deviendra bien entendu une référence dans la gestion de projets de n’importe quelle entité.
+
+## Exemples
+
+### Applis
+
+Je prends l'exemple de 4 applis la plupart du temps : wekan, loomio, rocketchat, et mediawiki. Ca ne veut pas dire que ce seront celles intégrées dans communecter, c'est juste des exemples pour qu'on visualise bien.
  
 # Valeurs
  
@@ -49,10 +55,20 @@ Ce qui nous permet d'avoir plusieurs serveurs qui communiquent entre eux, sans a
 ### POURQUOI ?
  
 Cela permet plusieurs choses.
- 
+
+#### Plus de démocratie
+
+La difficulté pour d'autres d'héberger une application va les obliger à utiliser des serveurs qui ne leur appartiennent pas. Or la dépendance qui en émerge crée un rapport de domination entre la personnes qui possèdent les serveurs et la personnes qui les utilise. Plus l'hébergeur a des serveurs qui lui appartiennent (on parle ici bien des serveurs et pas des datas parce que bien heureusement on fait de l'open data), plus le rapport de domination augmente et plus il peut déteindre sur d'autres secteurs (par exemple des politiques publiques, ou autre...).
+
+Sans avoir de chiffres, ceci est quelque chose qui peut arriver. L'un des but de la décentralisation des serveurs (le mieux étant d'en faire des communs), est d'annihiler ce rapport de domination. Sans rapport de domination c'est le choix des citoyens qui est réellement mis en avant sans filtre, et ça, c'est bien !
+
+Prenons google par exemple, grâce à leur monopole sur certaines applis web, cela leur permet de faire pression sur des points stratégiques pour arriver à leur fin. Ils ne le font peut être pas, peut être que oui, là n'est pas la question. Ils ont la possibilité de le faire, si l'on recherche plus de démocratie, il faut au maximum éviter les rapports de domination, et en informatique une chose à faire est de décentraliser les serveurs qui contiennent les données et repenser la propriété de ces derniers (#communs).
+
 #### Pour la personne qui s'auto-héberge
  
-Elle ne dépend pas d'une tierce organisation, elle est donc indépendante. Le rapport de domination entre l'organisation qui a développé l'outil et la personne n'existe pas. En plus de cela elle est libre de pouvoir filtrer les données qu'elle souhaite, utiliser les protocoles qu'elle a envie, etc... Libre et indépendante, c'est tout de même sympa :D
+Elle ne dépend pas d'une tierce organisation, elle est donc indépendante. Le **rapport de domination** entre l'organisation qui a développé l'outil et la personne n'existe pas.
+
+En plus de cela elle est libre de pouvoir filtrer les données qu'elle souhaite, utiliser les protocoles qu'elle a envie, etc... Libre et indépendante, c'est tout de même sympa :D
  
 #### Pour les sites avec un gros besoin d'hébergement (type communecter)
  
@@ -101,11 +117,23 @@ Ce type de feature doit être déterminé en fonction de nos besoins et listés 
  
 ### Une gestion des applis à la Google
  
-L'une des choses qu'on peut reprocher à sandstorm c'est d'avoir une barre sur la gauche qui met constamment les outils qu'on utilise. Alors c'est pratique quand tu veux facilement changer d'outils, mais par contre ça t'obstrue toute une partie de l'écran. Et si tu travailles sur un PC portable, ce n'est pas gérable.
+L'une des choses qu'on peut reprocher à sandstorm c'est d'avoir une barre sur la gauche qui met constamment les outils qu'on utilise. Alors c'est pratique quand tu veux facilement changer d'outils, mais c'est confusant parce qu'il y a trop d'informations à gérer à l'écran. En plus de ça, cela obstrue toute une partie de l'écran donc si tu travailles sur un PC portable, ce n'est pas gérable.
  
-Google utilise une barre horizontale pour naviguer entre ces applis et gérer des options pour spécifique à chaque appli. Dans certaines applis (par exemple Google doc), nous n’avons pas accès aux autres applis.
- 
-Copions les ! Créons une icone “appli” en haut à droite qui liste toutes les applis auxquelles on a accès.
+Google (qui est la référence dans le design d'applis web) par contre utilise deux barres horizontales. La plus haute est celle qui ne change pas de design, elle aura toujours les mêmes caractéristiques. Voici dans le détail de cette dernière (de gauche à droite) :
+* le logo de l'appli en cours d'utilisation pour revenir sur sa page d'accueil,
+* une barre de recherche pour rechercher dans l'appli en cours d'utilisation
+* un bouton "applis" pour naviguer entre les différentes applis
+* un bouton "notification" pour voir les notifications de toutes les applis de google
+* un bouton avec notre photo pour gérer ses paramètres et ses différents comptes (souvent un perso, un pro, et potentiellement plus en fonction des associations que l'on gère)
+
+La deuxième barre est spécifique à chaque application.
+
+On pourrait prendre le même design pour l'appliquer à communecter (toujours de gauche à droite) : 
+* le logo de l'appli en cours d'utilisation pour revenir sur sa page d'accueil
+* une barre de recherche pour rechercher dans l'appli en cours d'utilisation
+* un bouton "applis" pour naviguer entre les différentes applis
+* un bouton "notification" pour voir les notifications de toutes les applis
+* un bouton avec notre photo pour gérer ses paramètres et ses différentes ENTITES
  
 Remarquons que chaque appli (rocketchat, loomio, wekan, mediawiki) a déjà une barre horizontale qui reste. quand on scroll. Il suffira alors d’ajouter l'icône applis.
  
@@ -155,7 +183,9 @@ Soit cette instance vient d'une ENTITE parente (ORGANISATION ou LIEU par exemple
  
 Soit cette instance vient d'une ENTITE enfant (PROJET par exemple). Dans ce cas on va créer un nouveau dossier dans le wekan du nom de l'ENTITE parente avec dans ce dossier deux tableaux : "General" qui est le tableau qui regroupe toutes les actions de tous les tableaux du dossier, et "NomDeLEntiteEnfant" qui est le tableau de l'ENTITE enfant. Quand on ajoute une action dans le tableau de l'ENTITE enfant, l'action est aussi visible dans le tableau général.
  
-##
+## Loomio
+
+Quand on ouvre une nouvelle instance de loomio
  
 ## Quels liens entre les différentes applis ?
  
