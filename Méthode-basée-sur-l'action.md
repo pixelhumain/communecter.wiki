@@ -1,29 +1,97 @@
-Au sein de communecter, notre méthode de travail est basée sur l'action. On favorise plus l'action à la discussion. Le schéma classique est : on prend une décision si une action est à faire ou non, et on fait l'action (parfois même on continue à faire une action qui ne fonctionne pas parce qu'on en a pris la décision). Le schéma ici est différent : on fait l'action, si elle marche (c'est à dire que des personnes continuent de faire l'action), l'action continue, sinon, elle s'arrête. Ainsi, la plupart du temps, pas besoin de prendre de décision, on favorise ainsi l'initiative personnelle.
+Au sein de communecter, notre méthode de travail est basée sur l'action : on favorise plus l'action à la discussion.
 
-# Qu'est ce qu'un action ?
+Le schéma habituel étant : on prend une décision si une action est à faire ou non, et on fait l'action (parfois même on continue à faire une action qui ne fonctionne pas parce qu'on en a pris la décision). Cela peut prendre du temps en délibération et parfois les personnes effectuant l'action ne sont pas d'accord avec la décisions prises.
+
+Le schéma que nous avons adopté est différent : on fait l'action, si elle marche (c'est à dire que des personnes continuent de faire l'action), l'action continue, sinon, elle s'arrête. Ainsi, la plupart du temps, pas besoin de prendre de décision, on favorise l'initiative individuelle.
+
+# Qu'est ce qu'une action ?
 
 ## Définition
 
-A chaque fois que l'on fait quelque chose, c'est une action : prendre un objet, manger, regarder une vidéo. Ici, quand on parle d'action, on fait bien sûr référence aux actions qui rentrent dans l'objectif du commun : "créer une plateforme internet pour permettre à chaque personne de savoir ce qu'il se passe au sein de sa localité, et de pouvoir facilement contribuer aux projets et organisations de ce territoire."
+A chaque fois que l'on fait quelque chose, c'est une action : prendre un objet, manger, regarder un arbre...
 
-Donc une action, est une mise en mouvement qui permet de se rapprocher de l'objectif.
+Au sein du commun, quand on parle d'action, on fait référence aux actions qui rentrent dans l'objectif de ce dernier: "créer une plateforme internet pour permettre à chaque personne de savoir ce qu'il se passe au sein de sa localité, et de pouvoir facilement contribuer aux projets et organisations de ce territoire."
+
+**Pour être plus rigoureux** : Une action est une mise en mouvement d'une personne pour répondre à un but bien précis. Elle est facilement faisable et compréhensible, et peu coûteuse en temps. Elle est liée à des compétences bien spécifiques et parfois à un nombre de participants.
+
+## Pour schématiser
+
+Une action c'est : 
+* Un objectif
+* Des ressources : 
+* * qu'on va utiliser
+* * qu'on va créer
+* Des compétences
+* Un nombre de participants
+* Court dans le temps
 
 ## Exemples
 
-Une action peut être beaucoup de choses très différente : 
-* écrire un bout de code
-* établir un nouveau partenariat
+Voici quelques exemples d'actions : 
+* coder une fonction
 * publier un document
-* écrire dans le wiki
+* écrire une page dans le wiki
 * ...
 
-# Caractéristiques d'une action
+# Qu'est ce qu'une mission ?
 
-Pour faciliter la contribution extérieure, votre action doit respecter un certain nombre de règles, elle doit être :
+## Définition
 
-## Catégorisée
+Parfois l'échelle d'une action est trop petite pour organiser son travail. On préfèrera alors parler de mission. Une mission est composée de plusieurs actions qui répondent à l'objectif de la mission. La mission invoque, comme l'action, des compétences spécifiques et parfois aussi un nombre de contributeurs bien précis. A la différence de l'action, une mission est longue dans le temps.
 
-Pour qu'on puisse facilement savoir si l'on peut contribuer ou non à une action, il est bon de la taguer. Ces tags sont avant tout là pour voir quelles sont les thématiques en lien avec l'action.
+## Pour schématiser
+
+Une mission c'est : 
+* Un objectif
+* Des ressources : 
+* * qu'on va utiliser
+* * qu'on va créer
+* Des compétences
+* Un nombre de contributeurs
+* Composé de plusieurs actions
+* Long dans le temps
+
+## Exemples
+
+Voici quelques exemples de mission : 
+* Implémenter un nouveau module au sein de Communecter
+* Faire une campagne de communication
+* Partir à la recherche de partenaires
+* ...
+
+# En résumé
+
+## Caractéristiques d'un commun
+
+On peut considérer que la mission est un petit commun, et que l'action est une petite mission. Les caractéristiques de ces 3 entités sont très similaires. Voici ce qu'est un commun : 
+
+* Un objectif
+* Des ressources : 
+* * qu'on va utiliser et rendre pérenne
+* * qu'on va créer
+* Des compétences
+* Un nombre de contributeurs
+* Composé de plusieurs actions et missions
+* Très long voire illimité dans le temps
+
+## 3 différentes échelles
+
+Dans un commun, vous avez 3 niveaux d'abstraction : 
+* Le commun qui va réunir toutes les personnes qui veulent œuvrer pour son objectif.
+* Les missions qui permettent de mettre en mouvement beaucoup de monde pour une durée longue et remplir un objectif ambitieux. Cet objectif est inclut dans l'objectif du commun.
+* Les actions qui soit font partie d'une mission, soit sont indépendantes.
+
+L'échelle d'une mission et d'une action ne sont pas les mêmes, mais leurs règles et la manière d'aborder leur documentation est exactement pareil.
+
+# Règles d'une action / mission
+
+Pour faciliter la contribution extérieure, votre action / mission doit respecter un certain nombre de règles, elle doit être :
+
+## Caractérisée
+
+Pour qu'on puisse facilement savoir si l'on peut contribuer ou non à une action / mission, il est bon de la taguer. Ces tags sont avant tout là pour voir quelles sont les thématiques en lien avec l'action.
+
+Il faut aussi en définir les compétences, le nombre de contributeur/ices, et leur rôle s'ils en ont.
 
 ## Compréhensible en 30 secondes
 
@@ -53,11 +121,9 @@ Il ne doit pas y avoir de barrières fortes à la contribution de l'action. Les 
 
 Pour pouvoir facilement revenir en arrière, il faut historiser les tâches effectuées durant l'action. Historiser permettra toujours de revenir à une version antérieure de l'action qui fonctionnait.
 
-## Planifiée** : état d'avancement (à faire, en cours, fait et poubelle) et date d'échéance pour savoir jusqu'à quand la tâche est valide (accepter de l'abandonner si l'échéance est dépassée)
+## Planifiée
 
-#Personnalisée
-
-Pour savoir si l'on veut contribuer à une action, il est bon de savoir qui y contribue déjà. Ainsi il est est bon de faire une liste des participants. Et de préciser s'il y en a, le rôle de chacun. Le mieux étant aussi de préciser les compétence dont une action a besoin
+État d'avancement (à faire, en cours, fait et poubelle) et date d'échéance pour savoir jusqu'à quand la tâche est valide (accepter de l'abandonner si l'échéance est dépassée)
 
 # Légitimité d'une action
 
