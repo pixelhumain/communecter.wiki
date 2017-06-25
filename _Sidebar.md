@@ -14,6 +14,9 @@
 * [Doc de l'API](https://github.com/pixelhumain/communecter/wiki/Doc-de-l'API)
 * [Interopérabilité](https://github.com/pixelhumain/communecter/wiki/Interoperabilité)
 
+### [Outils numériques]
+* [Liste des channels du chat](https://github.com/pixelhumain/communecter/wiki/Liste-de-tous-les-channels)
+
 ### [Rédaction collaborative d'articles](https://github.com/pixelhumain/communecter/wiki/Comment-participez-vous-au-renouveau-d%C3%A9mocratique-%3F)
 * [Lettre d'info n°1](https://github.com/pixelhumain/communecter/wiki/Lettre-d'info-Communecter-n%C2%B01)
 
