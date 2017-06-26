@@ -10,11 +10,11 @@ Le schéma que nous avons adopté est différent : on fait l'action, si elle mar
 
 A chaque fois que l'on fait quelque chose, c'est une action : prendre un objet, manger, regarder un arbre...
 
-Au sein du commun, quand on parle d'action, on fait référence aux actions qui rentrent dans l'objectif de ce dernier: "créer une plateforme internet pour permettre à chaque personne de savoir ce qu'il se passe au sein de sa localité, et de pouvoir facilement contribuer aux projets et organisations de ce territoire."
+Au sein du commun, quand on parle d'action, on fait référence aux actions qui rentrent dans l'objectif de ce dernier: "créer la meilleure plateforme internet pour permettre à chaque personne de savoir ce qu'il se passe au sein de sa localité, et de pouvoir facilement contribuer aux projets et organisations de ce territoire."
 
 **Pour être plus rigoureux** : Une action est une mise en mouvement d'une personne pour répondre à un but bien précis. Elle est facilement faisable et compréhensible, et peu coûteuse en temps. Elle est liée à des compétences bien spécifiques et parfois à un nombre de participants.
 
-## Pour schématiser
+## Caractéristiques
 
 Une action c'est : 
 * Un objectif
@@ -39,7 +39,7 @@ Voici quelques exemples d'actions :
 
 Parfois l'échelle d'une action est trop petite pour organiser son travail. On préfèrera alors parler de mission. Une mission est composée de plusieurs actions qui répondent à l'objectif de la mission. La mission invoque, comme l'action, des compétences spécifiques et parfois aussi un nombre de contributeurs bien précis. A la différence de l'action, une mission est longue dans le temps.
 
-## Pour schématiser
+## Caractéristiques
 
 Une mission c'est : 
 * Un objectif
@@ -68,7 +68,7 @@ On peut considérer que la mission est un petit commun, et que l'action est une 
 * Un objectif
 * Des ressources : 
 * * qu'on va utiliser et rendre pérenne
-* * qu'on va créer
+* * qu'on va créer et rendre pérenne
 * Des compétences
 * Un nombre de contributeurs
 * Composé de plusieurs actions et missions
@@ -134,3 +134,7 @@ Il est important de ne pas avoir peur de faire des erreurs. L'historisation est 
 Si deux actions rentrent en collision, il est important de rappeler l'objectif principal pour trouver un terrain d'entente, afin de trouver un terrain d'entente qui n'est pas de faire son action, mais bien de parvenir à l'objectif final.
 
 L'impossibilité de se mettre d'accord sur deux actions concurrentes doit amener à annuler les deux actions ou d'en créer une troisième qui s'inspire des actions concurrentes.
+
+# Outils numériques
+
+Pour lister vos actions, vous pouvez utiliser [l'application open source wekan](https://wekan.indie.host/b/CBcoopTTHYETvRX5E/communecter). Une action = une carte / Une mission = une étiquette.
