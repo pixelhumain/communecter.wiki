@@ -1,17 +1,35 @@
-Les règles du commun "Communecter" en terme de gouvernance sont faites pour faciliter la prise d'initiative personnel, si vous pensez que ces règles ne sont pas adaptées à cet objectif, vous pouvez les remettre en question en commençant par en parler sur le chat dans le canal [#co_gouvernance](https://chat.lescommuns.org/channel/co_gouvernance). 
+[EN COURS D'ECRITURE]
+
+Les règles du commun "Communecter" en terme de gouvernance sont faites pour faciliter la prise d'initiative personnel, si vous pensez que ces règles ne sont pas adaptées à cet objectif, vous pouvez les remettre en question en commençant par en parler sur le chat dans le canal [#co_gouvernance](https://chat.lescommuns.org/channel/co_gouvernance).
+
+Si vous ne savez pas ce qu'est une action au sein de Communecter, veuillez lire cette page avant : [[Méthode basée sur l'action]]
 
 # Quand doit-on prendre une décision ?
 
-Très concrètement, on prend des décisions absolument tout le temps dans la vie. Pour chaque action que l'on effectue, on a pris la décision d'effectuer cette action que ce soit conscient ou inconscient. Au sein d'un projet collectif, on prend des décisions pour savoir si l'on a le droit de faire telle ou telle action. Au sein de communecter, la prise de décision se fait de manière personnelle une action peut être n'importe quoi : 
-* push un bout de code
-* établir un nouveau partenariat
-* publier un document
-* écrire dans le wiki
-* ...
+En général dans la vie, on prend des décisions absolument tout le temps. Pour chaque action que l'on effectue, on a pris la décision d'effectuer cette action que ce soit conscient ou inconscient. Au sein d'un projet collectif, quand on parle de prise de décision, c'est pour déterminer si l'on a le droit de faire telle ou telle action.
 
-
+Au sein de communecter, il n'y pas de réelles prise de décision collective. Il y a des personnes qui veulent faire des actions et d'autres qui les conseillent, ou qui les aident en contribuant à leur action. La prise de décision est avant tout personnelle : Ai-je envie de donner de mon temps pour faire cette action ?
 
 # Règles pour la prise de décision
+
+Néanmoins, il existe quelques règles qui permettent de transformer l'initiative personnelle en moteur de l'action collective.
+
+## Documentation
+
+Quand vous avez une idée d'une action, il est bon de la documenter. Cela permet de mettre des mots sur une idée, ce qui permet d'y voir plus clair et de savoir comment on va la mettre en place, mais aussi et surtout de la partager avec le reste du commun, voire dans un second temps de la propager à travers le monde. Voici comment [[Documenter une action]]
+
+## Communiquer sur votre idée
+
+Maintenant que votre action est bien claire pour tout le monde, vous pouvez communiquer dessus
+
+### Chat
+
+Un petit message sur le chat dans le ou les channel(s) qui sont en rapport avec votre action. Ce qui permettra aux personnes de pouvoir lire ce que vous avez écrit dans le wiki, et de prendre part à votre mission. 
+
+* Que ces personnes vous aident
+* Que ces personnes soient au courant de ce que vous faites. Ce qui permet deux choses :
+* * Qu'elles ne fassent pas la même choses elles aussi dans leur coin
+* * Qu'elles réutilisent vos travaux
 
 ## Si peu de monde est concerné par cette action
 
