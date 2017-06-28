@@ -12,6 +12,8 @@ Vous pouvez accéder à une carte Communecter via le site communecter.org, un si
 
 Comme pour wikipédia, un compte est indispensable pour modifier la fiche d’une organisation présente sur la carte. Nous pouvons s’inscrire sur Communecter en cliquant sur le bandeau en haut de la carte, puis “S’inscrire”. Entrer les informations puis cliquez sur je m’inscris.
 
+Alternativement, vous pouvez créer un compte via le site [Communecter](https://www.communecter.org/)
+
 ### Ajouter une organisation
 *En vidéo : https://youtu.be/DTuzy7bWo-0*
 ![Ajouter un lieu](http://animateurmultimedia.fr/partage/ajoutcarto.png)
