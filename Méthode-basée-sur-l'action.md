@@ -1,6 +1,6 @@
 Au sein de communecter, notre méthode de travail est basée sur l'action : on favorise plus l'action à la discussion.
 
-Le schéma habituel étant : on prend une décision si une action est à faire ou non, et on fait l'action (parfois même on continue à faire une action qui ne fonctionne pas parce qu'on en a pris la décision). Cela peut prendre du temps en délibération et parfois les personnes effectuant l'action ne sont pas d'accord avec la décisions prises.
+Le schéma classique utilisé par la plupart des organisation est : on prend une décision si une action est à faire ou non, et on fait l'action (parfois même on continue à faire une action qui ne fonctionne pas parce qu'on en a pris la décision). Cela peut prendre du temps en délibération et parfois les personnes effectuant l'action ne sont pas d'accord avec la décisions prises.
 
 Le schéma que nous avons adopté est différent : on fait l'action, si elle marche (c'est à dire que des personnes continuent de faire l'action), l'action continue, sinon, elle s'arrête. Ainsi, la plupart du temps, pas besoin de prendre de décision, on favorise l'initiative individuelle.
 
@@ -37,7 +37,7 @@ Voici quelques exemples d'actions :
 
 ## Définition
 
-Parfois l'échelle d'une action est trop petite pour organiser son travail. On préfèrera alors parler de mission. Une mission est composée de plusieurs actions qui répondent à l'objectif de la mission. La mission invoque, comme l'action, des compétences spécifiques et parfois aussi un nombre de contributeurs bien précis. A la différence de l'action, une mission est longue dans le temps.
+Parfois l'échelle d'une action est trop petite pour organiser son travail. On préfèrera alors parler de mission. Une mission est composée de plusieurs actions qui répondent à un objectif. La mission invoque, comme l'action, des compétences spécifiques et parfois aussi un nombre de contributeurs bien précis. A la différence de l'action, une mission est longue dans le temps.
 
 ## Caractéristiques
 
@@ -85,17 +85,24 @@ L'échelle d'une mission et d'une action ne sont pas les mêmes, mais leurs règ
 
 # Règles d'une action / mission
 
+*Pour plus de lisibilité, on utilisera le mot action pour parler du duo action/mission.*
+
 Pour faciliter la contribution extérieure, votre action / mission doit respecter un certain nombre de règles, elle doit être :
 
 ## Caractérisée
 
-Pour qu'on puisse facilement savoir si l'on peut contribuer ou non à une action / mission, il est bon de la taguer. Ces tags sont avant tout là pour voir quelles sont les thématiques en lien avec l'action.
+Pour qu'on puisse facilement savoir si l'on peut contribuer ou non à une action, il est préférable de la taguer. Ces tags sont avant tout là pour voir quelles sont les thématiques en lien avec l'action.
 
-Il faut aussi en définir les compétences, le nombre de contributeur/ices, et leur rôle s'ils en ont.
+Il peut aussi s'il le faut en définir les compétences, le nombre de contributeur/ices, et leur rôle s'ils en ont.
 
 ## Compréhensible en 30 secondes
 
-L'action doit être facilement compréhensible pour que chacun puisse savoir s'il a l'envie ou les compétence d'aider à accomplir cette action. C'est à dire que le nom de l'action doit être le plus court et le plus clair possible. Que dans la description de l'action le premier paragraphe puisse être lut en moins de 15 secondes et qu'il comporte très clairement l'objectif de l'action. On pourra ensuite dans les paragraphes suivant expliquer plus en profondeur comment on va effectuer l'action.
+L'action doit être facilement compréhensible pour que chacun puisse savoir s'il a l'envie ou les compétence d'aider à accomplir cette action. C'est à dire :
+* que le nom de l'action doit être le plus court et le plus clair possible
+* que dans la description de l'action le premier paragraphe puisse être lut en moins de 15 secondes
+* que ce paragraphe comporte très clairement l'objectif de l'action.
+
+On pourra ensuite dans les paragraphes suivant expliquer plus en profondeur comment on va effectuer l'action.
 
 ## Open source
 
@@ -103,7 +110,7 @@ Votre action doit respecter les valeurs de l'open source, c'est à dire qu'elle 
 
 ### Facile à copier
 
-Pour faciliter sa réutilisation par des tiers personnes, il faut documenter tout ce que l'on fait. La [[Documentation d'une action]] doit permettre de répondre à la plupart des questions que se poseraient les personnes sur l'action : 
+Pour faciliter sa réutilisation par des tiers personnes, il faut documenter tout ce que l'on fait : voir [[Comment documenter une action]] : 
 * Comment faites vous l'action ?
 * Quels outils utilisez vous ?
 * Combien de temps cela vous prend-il ?
@@ -123,17 +130,26 @@ Pour pouvoir facilement revenir en arrière, il faut historiser les tâches effe
 
 ## Planifiée
 
-État d'avancement (à faire, en cours, fait et poubelle) et date d'échéance pour savoir jusqu'à quand la tâche est valide (accepter de l'abandonner si l'échéance est dépassée)
+Pour qu'on puisse facilement pouvoir situé l'action dans le temps, voici ce qu'il faut faire :
+* Toujours montrer l'état d'avancement (à faire, en cours et finie).
+* Si besoin est, rendre la date d'échéance visible pour savoir jusqu'à quand la tâche est valide.
+* Si la date d'échéance est dépassée, accepter d'abandonner l'action.
 
-# Légitimité d'une action
-
-La **légitimité** d'une action dépend de sa **réutilisation** et non des décisions de personnes non impliquées dans l'action. Alors **faites**, puis **montrez** et enfin **peaufinez** !
-
-Il est important de ne pas avoir peur de faire des erreurs. L'historisation est là pour pouvoir revenir en arrière si besoin, et l'erreur est un processus important et nécessaire d'apprentissage par la pratique !
+# Conflit
 
 Si deux actions rentrent en collision, il est important de rappeler l'objectif principal pour trouver un terrain d'entente, afin de trouver un terrain d'entente qui n'est pas de faire son action, mais bien de parvenir à l'objectif final.
 
 L'impossibilité de se mettre d'accord sur deux actions concurrentes doit amener à annuler les deux actions ou d'en créer une troisième qui s'inspire des actions concurrentes.
+
+# En résumé
+
+## Légitimité d'une action
+
+La **légitimité** d'une action dépend de sa **réutilisation** et non des décisions de personnes non impliquées dans l'action. Alors **faites**, puis **montrez** et enfin **peaufinez** !!!
+
+## Droit à l'erreur : N'ayez pas peur d'expérimenter !
+
+Il est important de ne pas avoir peur de faire des erreurs. L'historisation est là pour pouvoir revenir en arrière si besoin, et l'erreur est un **processus important** et nécessaire d'apprentissage par la pratique !
 
 # Outils numériques
 
