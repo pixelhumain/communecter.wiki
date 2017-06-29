@@ -24,12 +24,12 @@ Maintenant que votre action est bien claire pour tout le monde, vous pouvez comm
 
 ### Chat
 
-Un petit message sur le chat dans le ou les channel(s) qui sont en rapport avec votre action. Ce qui permettra aux personnes de pouvoir lire ce que vous avez écrit dans le wiki, et de prendre part à votre mission. 
+Un petit message sur le chat dans le ou les channel(s) qui sont en rapport avec votre action. Ce qui permettra aux personnes de pouvoir lire ce que vous avez écrit dans le wiki, et de prendre part à votre action. Comme ces personnes ont la possibilité de lire votre action voici ce que cela permet :
 
 * Que ces personnes vous aident
-* Que ces personnes soient au courant de ce que vous faites. Ce qui permet deux choses :
-* * Qu'elles ne fassent pas la même choses elles aussi dans leur coin
-* * Qu'elles réutilisent vos travaux
+* Qu'elles vous conseillent sur la manière dont vous pourriez faire votre action
+* Qu'elles ne fassent pas la même choses elles aussi dans leur coin
+* Qu'elles réutilisent vos travaux
 
 ## Si peu de monde est concerné par cette action
 
