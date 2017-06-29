@@ -1,32 +1,5 @@
-# ATTENTION : le wiki a été transféré sur [celui du nouveau module CO2](https://github.com/pixelhumain/co2/wiki)
+# ATTENTION
 
+le wiki a été transféré sur [celui du nouveau module CO2](https://github.com/pixelhumain/co2/wiki)
 
-
-***
-
-***
-
-***
-
-
-
-Bienvenue sur le wiki de Communecter
-
-Les pages suivantes sont maintenues par l'équipe Documentation de Communecter
-
-Nous joindre par [tchat](https://chat.lescommuns.org/channel/accueil)
-
-# Glossaire
-
-* **Communecter** : réseau social citoyen qui est le coeur du projet
-
-* **Commun'Event** : applicaton web (pour Android) qui permet d'accéder aux événements de Communecter sur smartphone
-
-* **Network** : carte thématique basée sur une sélection de données dans Communecter
-[En savoir plus](https://github.com/pixelhumain/communecter/wiki/Network)
-
-* **Open Atlas** : association (basée à la réunion) qui porte juridiquement le projet
-
-* **Pixel Humain** : collectif de développeurs qui code les outils autour
-
-* **CoPi** : Communecter sur Raspery Pi : Autonome, en locale, intéroperable [En savoir plus](https://github.com/pixelhumain/communecter/wiki/CoPi)
+Veuillez édité ce dernier à présent. Merci ! <3
