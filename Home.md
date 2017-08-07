@@ -1,5 +1,4 @@
-# ATTENTION
+Le contenu de ce WIKI a été transféré dans [un dépôt dédié au WIKI](https://github.com/pixelhumain/wiki/wiki) :
+https://github.com/pixelhumain/wiki/wiki
 
-le wiki a été transféré sur [celui du nouveau module CO2](https://github.com/pixelhumain/co2/wiki)
-
-Veuillez éditer ce dernier à présent. Merci ! <3
+Veuillez consulter et contribuer à [ce WIKI](https://github.com/pixelhumain/wiki/wiki) dorénavant.
