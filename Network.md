@@ -22,7 +22,7 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 ## Créer une carte personnalisée
 1. Copiez le code ci-dessous dans un nouveau Gist : http://gist.github.com/
 1. Cliquez sur Raw (en haut à droite de votre code)
-1. Ouvrez un nouvel onglet pour ouvrir l'URL suivante : `https://www.communecter.org/communecter?network=LienDuRAW`
+1. Ouvrez un nouvel onglet pour ouvrir l'URL suivante : `https://www.communecter.org/network/default/index?src=LienDuRAW`
 
 
 ***
