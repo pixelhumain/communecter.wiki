@@ -1,4 +1,1 @@
-Le contenu de ce WIKI a été transféré dans [un dépôt dédié au WIKI](https://github.com/pixelhumain/wiki/wiki) :
-https://github.com/pixelhumain/wiki/wiki
-
-Veuillez consulter et contribuer à [ce WIKI](https://github.com/pixelhumain/wiki/wiki) dorénavant.
+Ça se passe ici désormais : **[doc.co.tools](https://doc.co.tools/)**
